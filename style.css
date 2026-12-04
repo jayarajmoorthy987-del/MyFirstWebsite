@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  letter-spacing: 3px;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.collection {
+  flex: 3;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Product card */
+figure {
+  margin: 0;
+  width: 220px;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover effect on card */
+figure:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+figure img {
+  width: 100%;
+  display: block;
+  transition: transform 0.3s;
+}
+
+/* Hover effect on image */
+figure:hover img {
+  transform: scale(1.05);
+}
+
+figure {
+  /* keeps zoomed image inside the card */
+  overflow: hidden;
+}
+
+figcaption {
+  padding: 10px;
+  text-align: center;
+}
+
+figcaption h3 {
+  margin: 5px 0;
+}
+
+button {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Hover effect on button */
+button:hover {
+  background-color: #b71c28;
+}
+
+/* Cart */
+.cart {
+  flex: 1;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  height: fit-content;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.cart ul {
+  padding-left: 20px;
+}
+
+.cart li {
+  margin-bottom: 8px;
+}
+
+.cart li button {
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+.clear-btn {
+  background-color: #444;
+}
+
+.clear-btn:hover {
+  background-color: #000;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Small screens */
+@media (max-width: 700px) {
+  main {
+    flex-direction: column;
+  }
+}
